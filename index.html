@@ -5,8 +5,9 @@
 <title>Humanity is Destined to Die</title>
 <meta name="claude:search" content="Online reader for the fantasy novel Humanity is Destined to Die by Lateef H.A. Readers open the prologue and chapters, change text size, switch between day and night pages, and return to where they stopped. Crimson illustrated cover, with blue pages for the Moana arc, with a cracked sky and a descending archangel. Web novel, light novel, e-book reader.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Humanity is Destined to Die, a fantasy novel by Lateef H.A. Read the first two arcs free.">
+<meta name="description" content="Seventy children. Seven trials. Only the strong shall survive. A fantasy novel by Lateef H.A, free to read.">
 <meta name="theme-color" content="#8e1522">
+<meta property="og:type" content="book"><meta property="og:title" content="Humanity is Destined to Die"><meta property="og:description" content="Seventy children. Seven trials. Only the strong shall survive. A fantasy novel by Lateef H.A, free to read."><meta property="og:url" content="https://lateefhassan550-ui.github.io/destined-to-die/"><meta property="og:image" content="https://lateefhassan550-ui.github.io/destined-to-die/cover.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="An archangel descends through a cracked red sky above waiting children"><meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" media="print" onload="this.media='all'">
 <style>
@@ -108,6 +109,7 @@ article h3{font:700 1.5em/1.15 var(--title);margin:1.9em 0 .7em}
 .note{margin-top:3em;padding-top:1.6em;border-top:1px solid var(--rule);font-size:.9em;color:var(--soft)}.note h3{margin-top:0;color:var(--ink)}
 article ol{padding-left:1.4em;margin:0 0 1.15em}article li{margin-bottom:.8em;padding-left:.2em}
 article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.06;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='240'%3E%3Ctext x='30' y='150' transform='rotate(-24 150 120)' font-family='Georgia' font-size='28' fill='%23b03040'%3ELateef H.A%3C/text%3E%3C/svg%3E")}
+#soon{background:var(--band);color:#fff;text-align:center;padding:44px 22px 48px;margin:36px 0 32px}#soon h2{font-size:clamp(32px,6vw,46px)}#soon p{max-width:440px;margin:14px auto 0;color:var(--pale);text-wrap:balance}
 #turn{max-width:680px;margin:auto;padding:12px 22px 72px;display:flex;flex-wrap:wrap;gap:12px}
 #turn a{flex:1 1 200px;padding:14px 18px;border:1px solid var(--rule);border-radius:3px;text-decoration:none;line-height:1.35}
 #turn a:hover{border-color:var(--red)}#turn small{display:block;font-size:14px;color:var(--soft)}
@@ -350,6 +352,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 </aside>
 </article>
 
+<section id="soon" hidden><h2>The second trial is coming</h2><p>You’ve reached the latest chapter. New ones will appear here, on this same link.</p></section>
 <nav id="turn" aria-label="Chapters"><a id="prev"></a><a id="next"></a></nav>
 </main>
 <button id="veil" hidden>Page hidden. Tap to keep reading.</button>
@@ -388,6 +391,7 @@ const show=()=>{clearTimeout(wait);
  document.querySelector('meta[name=theme-color]').content=getComputedStyle(root).getPropertyValue('--band').trim();
  $('home').hidden=!!cur;$('reader').hidden=!cur;$('veil').hidden=true;
  arts.forEach(a=>a.hidden=a!==cur);
+ $('soon').hidden=i!==arts.length-1;
  if(cur){link($('prev'),arts[i-1],'Previous');link($('next'),arts[i+1],'Next');goTo(place[cur.id]||0)}
  else{const l=arts[ids.indexOf(place.last)];if(l){$('start').href='#'+l.id;$('start').textContent='Continue: '+label(l)}
   location.hash==='#contents'?$('contents').scrollIntoView():scrollTo(0,0)}
