@@ -8,7 +8,7 @@
 <meta name="description" content="Humanity is Destined to Die, a fantasy novel by Lateef H.A. Read the first two arcs free.">
 <meta name="theme-color" content="#8e1522">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" media="print" onload="this.media='all'">
 <style>
 :root{color-scheme:light dark;--page:light-dark(#fff,#1d080c);--ink:light-dark(#210a0e,#f3dfdc);--soft:light-dark(#74474c,#c79a99);--rule:light-dark(#e6cfd0,#4a1c23);--red:light-dark(#a3182a,#ff8d7d);--band:#8e1522;--pale:#ffd0c4;--size:19px;--title:"Grenze Gotisch","Palatino Linotype",Georgia,serif}
 :root.sea{--page:light-dark(#fff,#04141f);--ink:light-dark(#06202f,#dcedf4);--soft:light-dark(#3f6577,#92b8c9);--rule:light-dark(#c9dfe8,#15394c);--red:light-dark(#0a6489,#6cc9e8);--band:#0b5273;--pale:#bfe6f3}
@@ -408,7 +408,7 @@ setSize();setMode();show();
 document.fonts?.ready.then(()=>{if(cur&&place[cur.id])goTo(place[cur.id])});
 if('serviceWorker'in navigator)addEventListener('load',async()=>{try{
  await navigator.serviceWorker.register('sw.js');const r=await navigator.serviceWorker.ready;
- await document.fonts?.ready;
+ await new Promise(r=>setTimeout(r,300));await document.fonts?.ready;
  r.active.postMessage(performance.getEntriesByType('resource').map(e=>e.name).filter(u=>/fonts\.(googleapis|gstatic)\.com/.test(u)));
  $('off').hidden=false}catch{}});
 }
