@@ -138,7 +138,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 #tell{max-width:680px;margin:auto;padding:12px 22px 28px}#tell label{display:block;font:700 30px/1.1 var(--title);margin-bottom:14px}
 #note{display:block;width:100%;padding:12px 14px;border:1px solid var(--soft);border-radius:3px;background:var(--page);color:var(--ink);font:17px/1.5 Literata,Georgia,serif;resize:vertical;-webkit-user-select:text;user-select:text}#note::placeholder{color:var(--soft);opacity:1}
 #send{margin-top:12px;min-height:48px;padding:8px 22px;border:0;border-radius:3px;background:var(--band);color:#fff;font-weight:600}#tellmsg{margin:10px 0 0;font-size:15px;color:var(--soft)}
-#soon{background:var(--band);color:#fff;text-align:center;padding:44px 22px 48px;margin:36px 0 32px}#soon h2{font-size:clamp(32px,6vw,46px)}#soon p{max-width:440px;margin:14px auto 0;color:var(--pale);text-wrap:balance}
+#soon{background:var(--band);color:#fff;text-align:center;padding:44px 22px 48px;margin:36px 0 32px}#soon h2{font-size:clamp(32px,6vw,46px)}#soon p{max-width:440px;margin:14px auto 0;color:var(--pale);text-wrap:balance}#want{margin-top:22px;min-height:52px;padding:8px 28px;border:0;border-radius:3px;background:#fff0e6;color:var(--band);font-weight:600}#want:hover{background:#fff}#soon :focus-visible{outline-color:#fff}#wantmsg{font-size:15px}
 #turn{max-width:680px;margin:auto;padding:12px 22px 72px;display:flex;flex-wrap:wrap;gap:12px}
 #turn a{flex:1 1 200px;padding:14px 18px;border:1px solid var(--rule);border-radius:3px;text-decoration:none;line-height:1.35}
 #turn a:hover{border-color:var(--red)}#turn small{display:block;font-size:14px;color:var(--soft)}
@@ -623,7 +623,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 </article>
 
 <form id="tell"><label for="note">Tell Lateef what you think</label><textarea id="note" rows="4" maxlength="1500" placeholder="Your thoughts on this chapter"></textarea><button id="send">Send on WhatsApp</button><p id="tellmsg" role="status">WhatsApp opens with your message ready to send. Lateef will see your number.</p></form>
-<section id="soon" hidden><h2>The second trial is coming</h2><p>You’ve reached the latest chapter. New ones will appear here, on this same link.</p></section>
+<section id="soon" hidden><h2>The second trial is coming. Do you want it?</h2><p>This is the latest chapter. If you want the next one, tell Lateef, and tell him your favourite character.</p><button id="want">Yes, I want it</button><p id="wantmsg" role="status">Opens WhatsApp with a message ready to finish. Lateef will see your number.</p></section>
 <nav id="turn" aria-label="Chapters"><a id="prev"></a><a id="next"></a></nav>
 </main>
 <button id="veil" hidden>Page hidden. Tap to keep reading.</button>
@@ -688,10 +688,11 @@ $('veil').onclick=reveal;
 // Reader messages: written here, sent from the reader's own WhatsApp
 const tip=$('tellmsg').textContent;note.value=get('note','');note.oninput=()=>{sent=false;put('note',note.value)};
 addEventListener('hashchange',()=>{if(sent)note.value='';sent=false;$('tellmsg').textContent=tip});
+const whatsapp=t=>{const a=document.createElement('a');a.href='https://wa.me/'+['234','909','652','6436'].join('')+'?text='+encodeURIComponent(t);a.target='_blank';a.rel='noopener';document.body.append(a);a.click();a.remove()};
+$('want').onclick=()=>{whatsapp(`I finished ${label(cur)} and I want the next one! My favourite character is `);$('wantmsg').textContent='Add your favourite character, then press send in WhatsApp.'};
 $('tell').onsubmit=e=>{e.preventDefault();const t=note.value.trim();
  if(!t){$('tellmsg').textContent='Write your message first.';note.focus();return}
- const a=document.createElement('a');a.href='https://wa.me/'+['234','909','652','6436'].join('')+'?text='+encodeURIComponent(`${cur.id==='prologue'?'Prologue':label(cur)+' ('+name(cur)+')'}: ${t}`);
- a.target='_blank';a.rel='noopener';document.body.append(a);a.click();a.remove();put('note','');sent=true;
+ whatsapp(`${cur.id==='prologue'?'Prologue':label(cur)+' ('+name(cur)+')'}: ${t}`);put('note','');sent=true;
  $('tellmsg').textContent='Now press send in WhatsApp.'};
 
 // Music: silent until a reader asks for it. Chapter 6 stays calm until the reader reaches #cue,
