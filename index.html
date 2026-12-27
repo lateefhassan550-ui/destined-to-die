@@ -43,6 +43,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .toc li b{font-size:19px;font-weight:600;line-height:1.3}.toc li a:hover b{text-decoration:underline}
 .toc li span{color:#ffd0c4;font-size:15px}.toc li em{font-style:normal;font-size:15px;color:#ffd0c4;grid-row:1/3;grid-column:2}
 .toc :focus-visible{outline-color:#fff}
+.who{display:block;padding:16px 18px;margin-bottom:46px;background:#1f4a2e;color:#f2fbe9;text-decoration:none;border-radius:3px}.who b{display:block;font:700 27px/1.1 var(--title)}.who span{font-size:15px;color:#cfe6c4}.who:hover b{text-decoration:underline}
 .toc.water{position:relative;background:#0b5273;color:#effaff;padding-top:84px;margin-top:-1px}
 .water .waves{position:absolute;inset:0 0 auto;display:block;width:100%;max-width:none;height:56px}
 .water li a{border-color:#3f8fb0}.water li span,.water li em{color:#bfe6f3}
@@ -76,6 +77,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 </header>
 <section class="toc" id="contents">
 <blockquote>“Have you ever wondered what the world would be like centuries from now?”</blockquote>
+<a class="who" href="#guide"><b>Meet the sects</b><span>Who’s who in the Forest and Mountain Climber Sects</span></a>
 <h2>The first arc</h2>
 <ol><li><a href="#prologue"><b>Prologue</b><span>Before the trials</span><em>1 min</em></a></li>
 <li><a href="#chapter-1"><b>How it All Started and Where it’s Going</b><span>Chapter One</span><em>2 min</em></a></li>
@@ -98,7 +100,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 </main>
 <style>
 #bar{position:sticky;top:0;z-index:5;background:var(--page);border-bottom:1px solid var(--rule);display:flex;align-items:center;gap:4px;padding:6px 10px}
-#bar a{margin-right:auto;padding:9px 8px;text-decoration:none;font-size:16px}
+#bar #small{margin-left:auto}#bar a{padding:9px 8px;text-decoration:none;font-size:16px}
 #bar button{min-width:44px;height:44px;padding:0 10px;border:0;background:none;border-radius:3px;font-size:16px}
 #bar button:hover,#bar a:hover{background:var(--rule)}
 #bar button:disabled{opacity:.35;cursor:default}
@@ -109,6 +111,10 @@ article h2{font-size:clamp(38px,7vw,56px)}
 article p{margin:0 0 1.15em;overflow-wrap:break-word}
 article h3{font:700 1.5em/1.15 var(--title);margin:1.9em 0 .7em}
 .note{margin-top:3em;padding-top:1.6em;border-top:1px solid var(--rule);font-size:.9em;color:var(--soft)}.note h3{margin-top:0;color:var(--ink)}
+.sect{--c:#1f4a2e;--l:#cfe6c4;--n:light-dark(#1f5a34,#9bd39f);margin:0 0 56px}.sect.mount{--c:#33404f;--l:#c9dcea;--n:light-dark(#2f4a66,#a9cbe6)}
+.sect .in{background:var(--c);color:#fff;padding:30px 24px 14px;border-radius:3px;margin-bottom:8px}.sect .in h3{font-size:2em;margin:0 0 .5em}.sect .in ul{padding-left:1.1em;margin:0 0 1.15em;color:var(--l)}.sect .in li{margin-bottom:.3em}.sect .in li strong{color:#fff}
+.who1{padding:26px 0 8px;border-bottom:1px solid var(--rule)}.who1 h4{font:700 1.65em/1.1 var(--title);margin:0 0 .35em;color:var(--n)}.who1 h4 small{font:400 .6em Literata,Georgia,serif;color:var(--soft);margin-left:.45em}.who1 .look{color:var(--soft);font-size:.92em}
+.few{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));column-gap:32px}
 article ol{padding-left:1.4em;margin:0 0 1.15em}article li{margin-bottom:.8em;padding-left:.2em}
 article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.06;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='240'%3E%3Ctext x='30' y='150' transform='rotate(-24 150 120)' font-family='Georgia' font-size='28' fill='%23b03040'%3ELateef H.A%3C/text%3E%3C/svg%3E")}
 #tell{max-width:680px;margin:auto;padding:12px 22px 28px}#tell label{display:block;font:700 30px/1.1 var(--title);margin-bottom:14px}
@@ -122,7 +128,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 #veil{position:fixed;inset:0;z-index:9;width:100%;border:0;background:var(--band);color:#fff0e6;font-size:21px;padding:24px}
 </style>
 <main id="reader" hidden>
-<nav id="bar" aria-label="Reading controls"><a href="#contents">Contents</a><button id="small" aria-label="Smaller text">A−</button><button id="big" aria-label="Larger text">A+</button><button id="mode">Night</button><i id="prog"></i></nav>
+<nav id="bar" aria-label="Reading controls"><a href="#contents">Contents</a><a id="gl" href="#guide">Guide</a><button id="small" aria-label="Smaller text">A−</button><button id="big" aria-label="Larger text">A+</button><button id="mode">Night</button><i id="prog"></i></nav>
 <article id="prologue" data-label="Prologue">
 <header><h2>Prologue</h2></header>
 <p class="t">“Have you ever wondered what the world would be like centuries from now?” a lingering voice whispers. The wind carries the echoes of a distant past, a time when humanity was a masterpiece of beauty and perfection. The world was a marvel of technology, filled with wonder and enchantment. But that was before the corrupting influence of the seven deadly sins – pride, envy, gluttony, and others – ravaged humanity, transforming the world into a dystopian nightmare.</p>
@@ -357,6 +363,49 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 <p class="t">Natasha’s hair changed from black to white</p>
 </aside>
 </article>
+<article id="guide" data-label="Guide">
+<header><h2>Meet the sects</h2></header>
+<section class="sect forest">
+<div class="in"><h3>The Forest Sect</h3>
+<p class="t">The Forest Sect lives deep in the Forest of Humanity. Its disciples are hunters first, with sharp senses and robes of green.</p>
+<p class="t">They all have elf ears. Before the seven sins ruined the world, elves and humans lived side by side. True elves are almost gone now, and the people of the Forest Sect are what remains: half-elves. The purest blood runs in the Patriarch’s family, which is why they can hold three gifts when most disciples hold one or two.</p>
+<p class="t"><strong>Their gifts</strong></p>
+<ul><li><strong>Earth:</strong> shaping soil and stone.</li><li><strong>Trees:</strong> bending wood, roots and branches.</li><li><strong>Animalists:</strong> speaking with the creatures of the forest. They also help to heal the injured.</li></ul>
+<p class="t"><strong>Children sent to the trials:</strong> thirteen
+</p></div>
+<div class="who1"><h4 class="t">Patriarch Aurelias</h4><p class="t">Calm and hard to read, until his family walks in. He is gentle with them, and he has a soft spot for his nephew Gabriel. He holds all three gifts of the forest.</p><p class="t look"><strong>Look:</strong> a green robe of the finest silk, covered in beautiful embroidery, and the pointed ears of his bloodline.</p></div>
+<div class="who1"><h4 class="t">Ernesto<small>age 19</small></h4><p class="t">Earth and trees. The strongest disciple in the sect, and he will be the first to tell you. He keeps his distance and looks out for himself. There is a reason for that, but he isn’t sharing it. Just remember: Ernesto is the besto.</p><p class="t look"><strong>Look:</strong> short, spiky dark hair, broad shoulders and an easy, confident smile. He wears a sleeveless green tunic, leather arm guards and a necklace of green stones.</p></div>
+<div class="who1"><h4 class="t">Richard</h4><p class="t">Animalist and trees. Ranked second, and usually found at Ernesto’s side. He is smart, caring and very strong, and he notices what other people miss.</p></div>
+<div class="who1"><h4 class="t">Alicia<small>age 16</small></h4><p class="t">Earth and trees. Ranked third. She is warm and brave, and she trains birds. Her white hair is a mystery. She was born on the night of a full moon, and they say her grandfather’s hair was white too.</p><p class="t look"><strong>Look:</strong> long white hair with thin braids and golden leaves pinned in it, and bright green eyes. Her deep green robe is stitched with gold vines, and a jade ring hangs at her waist. She fights with a long wooden staff.</p></div>
+<div class="who1"><h4 class="t">Greg<small>age 18</small></h4><p class="t">Earth and trees. Ranked fourth. His parents raised him to be strong and forgot to raise him with love. Alicia and Gabriel showed him what friendship is.</p><p class="t look"><strong>Look:</strong> dark, swept-back hair that falls to his neck, sharp green eyes and a serious face. He wears a green pendant and leather arm guards, and he hunts without his sect robe because it slows him down.</p></div>
+<div class="who1"><h4 class="t">Gabriel<small>age 15</small></h4><p class="t">Earth, trees and Animalist. The youngest of the friends and the Patriarch’s nephew. Three gifts are a lot to master, and he is easily distracted, but nobody is more loyal.</p></div>
+<div class="who1"><h4 class="t">The sisters</h4><ul><li><strong>The Licia sisters:</strong> Alicia, Felicia and Pulicia.</li><li><strong>The Ari sisters:</strong> Cari, Dari, Sari, Pari, Ari and Kari. All are Animalists except Dari, who controls earth.</li></ul></div>
+<div class="few">
+<div class="who1"><h4 class="t">Cari</h4><p class="t">Animalist. Ranked sixth, the highest of the Ari sisters. She will try to speak with any creature, even one that doesn’t want to listen.</p></div>
+<div class="who1"><h4 class="t">Dari</h4><p class="t">Earth. Ranked seventh. The only Ari sister who isn’t an Animalist, and a very skilled earth manipulator.</p></div>
+<div class="who1"><h4 class="t">Sari</h4><p class="t">Animalist. Ranked eighth.</p></div>
+<div class="who1"><h4 class="t">Pari</h4><p class="t">Animalist. Ranked ninth.</p></div>
+<div class="who1"><h4 class="t">Ari</h4><p class="t">Animalist. Ranked tenth, the last place in the sect’s top ten.</p></div>
+<div class="who1"><h4 class="t">Felicia</h4><p class="t">Animalist. Ranked eleventh, and Alicia’s younger sister.</p></div>
+<div class="who1"><h4 class="t">Pulicia</h4><p class="t">Earth. Ranked twelfth. She has plenty of potential, but she is too lazy to use it.</p></div>
+<div class="who1"><h4 class="t">Kari</h4><p class="t">Animalist. The thirteenth and last to be chosen. She believes everyone should work together.</p></div>
+</div>
+</section>
+<section class="sect mount">
+<div class="in"><h3>The Mountain Climber Sect</h3>
+<p class="t">The Mountain Climber Sect lives on Mount Fuji, the highest peak in the world. They are peaceful and private, and outsiders rarely see them. Many call them weak. They are also the richest of the seven sects, with jewels from their own mines.</p>
+<p class="t">At ten years old, each child is sent into the dark mines with the entrance blocked, and must find a way home.</p>
+<p class="t">The women cover their faces. It protects their skin, and it keeps the warriors’ minds on the battle.</p>
+<p class="t"><strong>Their gifts</strong></p>
+<ul><li><strong>Strength:</strong> most disciples force their way out of the mines with it.</li><li><strong>The Ores:</strong> the Patriarch’s family has a special gift with the Ores and jewels of the mountain. They don’t talk about it.</li></ul>
+<p class="t"><strong>Children sent to the trials:</strong> five
+</p></div>
+<div class="who1"><h4 class="t">Patriarch Akinola</h4><p class="t">Stern, careful and proud of his sons. He guards his family’s secrets closely.</p><p class="t look"><strong>Look:</strong> a robe set with jewels and gems from the mountain mines.</p></div>
+<div class="who1"><h4 class="t">Moremi</h4><p class="t">Akinola’s wife, and the mother of Segun and Juwon. She is one of the strongest people in the sect.</p><p class="t look"><strong>Look:</strong> her face is covered, like all the women of the sect.</p></div>
+<div class="who1"><h4 class="t">Segun<small>age 17</small></h4><p class="t">The elder son and the strongest disciple in the sect. He passed its trial at nine using his strength, and learned to control the Ores later.</p><p class="t look"><strong>Look:</strong> dark skin, short curly black hair, striking blue eyes and a calm half-smile. He wears a black robe with a pale sash, fur on one shoulder and a silver earring.</p></div>
+<div class="who1"><h4 class="t">Juwon<small>age 14</small></h4><p class="t">The younger son. He got lost in the mines at five and came out gifted. He is brilliant with the Ores, and he knows it.</p><p class="t look"><strong>Look:</strong> dark skin, short black curls and glowing amber eyes. He wears a pale wrapped robe and a small silver earring, with pale blue crystals at his neck and hanging from his belt.</p></div>
+</section>
+</article>
 
 <form id="tell"><label for="note">Tell Lateef what you think</label><textarea id="note" rows="4" maxlength="1500" placeholder="Your thoughts on this chapter"></textarea><button id="send">Send on WhatsApp</button><p id="tellmsg" role="status">WhatsApp opens with your message ready to send. Lateef will see your number.</p></form>
 <section id="soon" hidden><h2>The second trial is coming</h2><p>You’ve reached the latest chapter. New ones will appear here, on this same link.</p></section>
@@ -366,7 +415,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 <script>
 {
 const $=i=>document.getElementById(i),root=document.documentElement;
-const arts=[...document.querySelectorAll('article')],ids=arts.map(a=>a.id);
+const arts=[...document.querySelectorAll('article')],ids=arts.map(a=>a.id),chapters=arts.filter(a=>a.id!=='guide');
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('hdd-'+k))??d}catch{return d}};
 const put=(k,v)=>{try{localStorage.setItem('hdd-'+k,JSON.stringify(v))}catch{}};
 const label=a=>a.dataset.label,name=a=>a.querySelector('h2').textContent;
@@ -388,7 +437,7 @@ const spot=()=>{const n=parts().findIndex(p=>p.getBoundingClientRect().bottom>80
 const goTo=n=>{const p=parts()[n];scrollTo(0,n&&p?p.getBoundingClientRect().top+scrollY-76:0)};
 const track=()=>{if(!cur||moving)return;
  const h=root.scrollHeight-innerHeight;$('prog').style.transform=`scaleX(${h>0?Math.min(1,scrollY/h):1})`;
- place[cur.id]=spot();place.last=cur.id;put('place',place)};
+ place[cur.id]=spot();if(cur.id!=='guide')place.last=cur.id;put('place',place)};
 let wait;addEventListener('scroll',()=>{clearTimeout(wait);wait=setTimeout(track,80)},{passive:true});
 
 // Pages
@@ -399,8 +448,9 @@ const show=()=>{clearTimeout(wait);
  document.querySelector('meta[name=theme-color]').content=getComputedStyle(root).getPropertyValue('--band').trim();
  $('home').hidden=!!cur;$('reader').hidden=!cur;$('veil').hidden=true;
  arts.forEach(a=>a.hidden=a!==cur);
- $('soon').hidden=i!==arts.length-1;
- if(cur){link($('prev'),arts[i-1],'Previous');link($('next'),arts[i+1],'Next');goTo(place[cur.id]||0)}
+ const c=chapters.indexOf(cur),g=!!cur&&c<0;$('tell').hidden=$('turn').hidden=$('gl').hidden=g;$('soon').hidden=!cur||c!==chapters.length-1;
+
+ if(cur){link($('prev'),chapters[c-1],'Previous');link($('next'),chapters[c+1],'Next');goTo(place[cur.id]||0)}
  else{const l=arts[ids.indexOf(place.last)];if(l){$('start').href='#'+l.id;$('start').textContent='Continue: '+label(l)}
   location.hash==='#contents'?$('contents').scrollIntoView():scrollTo(0,0)}
  requestAnimationFrame(()=>{moving=false;track()})};
