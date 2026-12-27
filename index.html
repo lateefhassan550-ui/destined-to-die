@@ -13,6 +13,8 @@
 <style>
 :root{color-scheme:light dark;--page:light-dark(#fff,#1d080c);--ink:light-dark(#210a0e,#f3dfdc);--soft:light-dark(#74474c,#c79a99);--rule:light-dark(#e6cfd0,#4a1c23);--red:light-dark(#a3182a,#ff8d7d);--band:#8e1522;--pale:#ffd0c4;--size:19px;--title:"Grenze Gotisch","Palatino Linotype",Georgia,serif}
 :root.sea{--page:light-dark(#fff,#04141f);--ink:light-dark(#06202f,#dcedf4);--soft:light-dark(#3f6577,#92b8c9);--rule:light-dark(#c9dfe8,#15394c);--red:light-dark(#0a6489,#6cc9e8);--band:#0b5273;--pale:#bfe6f3}
+:root.blood{--page:light-dark(#fff,#0d0405);--ink:light-dark(#1a0507,#eedcd9);--rule:light-dark(#e3c9c9,#3d1015);--band:#2b0509;--pale:#f0a79c}
+:root.dawn{--page:light-dark(#fffdf5,#16120a);--ink:light-dark(#2a2110,#f3ead2);--soft:light-dark(#6e5c34,#c9b78a);--rule:light-dark(#eadfbd,#41361b);--red:light-dark(#7b5808,#eccb78);--band:#6b4d08;--pale:#fbe7b0}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -49,6 +51,9 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .water .waves{position:absolute;inset:0 0 auto;display:block;width:100%;max-width:none;height:56px}
 .water li a{border-color:#3f8fb0}.water li span,.water li em{color:#bfe6f3}
 .art{display:block;width:100%;height:auto;border-radius:3px}.toc .art{margin-bottom:30px}article .art{margin:0 0 36px}
+.toc.odin{background:#0f0304}.odin li a{border-color:#6d1219}.odin li span,.odin li em{color:#f0a79c}
+.toc.choice{background:#f1dca4;color:#2a2110}.choice li a{border-color:#c5a558}.choice li span,.choice li em{color:#5c4711}.choice .new{background:#6b4d08;color:#fff}.choice :focus-visible{outline-color:#6b4d08}
+article hr{border:0;margin:2.2em auto;width:72px;height:2px;background:var(--red);opacity:.6}article .li{margin:0 0 .4em;padding-left:1.1em;text-indent:-1.1em}article .li::before{content:'•';display:inline-block;width:1.1em;text-indent:0;color:var(--red)}article .li+p:not(.li){margin-top:1.15em}
 .foot{background:#1a0407;color:#f0bcae;padding:28px 20px 36px;text-align:center;font-size:15px}.foot p{margin:4px 0}
 </style>
 <main id="home">
@@ -191,7 +196,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 <p class="t">The Patriarch’s eyes narrowed slightly. “You’ve made progress, Juwon. But we must ensure our abilities remain hidden from those who would seek to exploit them. Our family’s connection to the Ores is what sets us apart, and we must protect it at all costs.”</p>
 <p class="t">The Patriarch continued, “The Ores in the mountains are the purest form of Ores, and the jewels are the prettiest. Once one is of age in the Mountain Climber sect, particularly ten years old, they are sent to the mines with a blocked entrance. Shrouded in complete darkness, they must find a way to return home. Others use their abilities to force open a path or develop the skill of communicating with the Ores and jewels in the mines, which helps to emit a radiant light that guides them.”</p>
 <p class="t">The Patriarch continued, “The only known people who have this ability are my family. Juwon was only five years old when he wandered into the mines. Unfortunately, a gust of wind blew a giant boulder, blocking the entrance. It was nighttime, and everyone was sleeping peacefully. By the time Juwon went missing and we found him, he was sleeping near the entrance of the cave.”</p>
-<p class="t">“It turned out that Juwon was extremely gifted and had unlocked the ability at a very tender age. This development made Juwon develop a sense of pride, although harmless but sometimes annoying. Juwon began his training as a disciple at the age of six, while others started at ten. He quickly surpassed his peers and showed complete mastery over the Ores. Currently, Juwon is fourteen years old, while his elder brother Segun is seventeen.”</p>
+<p class="t">“It turned out that Juwon was extremely gifted and had unlocked the ability at a very tender age. This development made Juwon develop a sense of pride, although harmless but sometimes annoying. Juwon began his training as a disciple at the age of six, while others started at ten. He quickly surpassed his peers and showed complete mastery over the Ores. Currently, Juwon is fifteen years old, while his elder brother Segun is seventeen.”</p>
 <p class="t">The Patriarch smiled, reflecting on his sons’ exceptional abilities. “Segun, unlike his younger brother, went through the normal process, but at a slightly early age. I started training him when he was nine years old, and he quickly developed strong energy, surpassing his peers. At nine, he took the trials of the sect and passed using his strength. Later, he developed his ability to manipulate the Ores during his training in the mines.”</p>
 <p class="t">The Patriarch’s eyes sparkled with pride. “Both of my sons are extremely extraordinary. They are like a ray of hope for the sect. The other disciples have only been able to pass the sect using force, and none have developed the ability to manipulate the Ores like my sons.”</p>
 <p class="t">He paused, his expression serious once again. “But with great power comes great responsibility. I must ensure that they are prepared for the challenges ahead and that they understand the weight of their abilities.”</p>
@@ -408,7 +413,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 <div class="who1"><h4 class="t">Patriarch Akinola</h4><p class="t">Stern, careful and proud of his sons. He guards his family’s secrets closely.</p><p class="t look"><strong>Look:</strong> a robe set with jewels and gems from the mountain mines.</p></div>
 <div class="who1"><h4 class="t">Moremi</h4><p class="t">Akinola’s wife, and the mother of Segun and Juwon. She is one of the strongest people in the sect.</p><p class="t look"><strong>Look:</strong> her face is covered, like all the women of the sect.</p></div>
 <div class="who1"><h4 class="t">Segun<small>age 17</small></h4><p class="t">The elder son and the strongest disciple in the sect. He passed its trial at nine using his strength, and learned to control the Ores later.</p><p class="t look"><strong>Look:</strong> dark skin, short curly black hair, striking blue eyes and a calm half-smile. He wears a black robe with a pale sash, fur on one shoulder and a silver earring.</p></div>
-<div class="who1"><h4 class="t">Juwon<small>age 14</small></h4><p class="t">The younger son. He got lost in the mines at five and came out gifted. He is brilliant with the Ores, and he knows it.</p><p class="t look"><strong>Look:</strong> dark skin, short black curls and glowing amber eyes. He wears a pale wrapped robe and a small silver earring, with pale blue crystals at his neck and hanging from his belt.</p></div>
+<div class="who1"><h4 class="t">Juwon<small>age 15</small></h4><p class="t">The younger son. He got lost in the mines at five and came out gifted. He is brilliant with the Ores, and he knows it.</p><p class="t look"><strong>Look:</strong> dark skin, short black curls and glowing amber eyes. He wears a pale wrapped robe and a small silver earring, with pale blue crystals at his neck and hanging from his belt.</p></div>
 </section>
 </article>
 
@@ -453,6 +458,7 @@ const link=(el,a,word)=>{el.hidden=!a;if(a){el.href='#'+a.id;el.innerHTML='<smal
 const show=()=>{clearTimeout(wait);
  const i=ids.indexOf(location.hash.slice(1));moving=true;cur=arts[i]||null;
  root.classList.toggle('sea',!!cur&&['chapter-6','chapter-7','chapter-8'].includes(cur.id));
+ const no=cur?+cur.id.split('-')[1]||0:0;root.classList.toggle('blood',no>8&&no<18);root.classList.toggle('dawn',no>17);
  document.querySelector('meta[name=theme-color]').content=getComputedStyle(root).getPropertyValue('--band').trim();
  $('home').hidden=!!cur;$('reader').hidden=!cur;$('veil').hidden=true;
  arts.forEach(a=>a.hidden=a!==cur);tags();
