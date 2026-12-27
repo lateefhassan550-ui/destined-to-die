@@ -109,6 +109,8 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 article{position:relative;max-width:680px;margin:auto;padding:52px 22px 24px;font-size:var(--size);line-height:1.72}
 article header{margin-bottom:38px}article header p{margin:0 0 6px;font-size:17px;color:var(--red)}
 article h2{font-size:clamp(38px,7vw,56px)}
+article .mus{margin-top:18px;min-height:44px;padding:6px 16px;border:1px solid var(--rule);border-radius:3px;background:none;color:var(--red);font-size:16px}article .mus:hover{border-color:var(--red)}
+#mu[aria-pressed=true]{background:var(--band);color:#fff}
 article p{margin:0 0 1.15em;overflow-wrap:break-word}
 article h3{font:700 1.5em/1.15 var(--title);margin:1.9em 0 .7em}
 .note{margin-top:3em;padding-top:1.6em;border-top:1px solid var(--rule);font-size:.9em;color:var(--soft)}.note h3{margin-top:0;color:var(--ink)}
@@ -129,16 +131,16 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 #veil{position:fixed;inset:0;z-index:9;width:100%;border:0;background:var(--band);color:#fff0e6;font-size:21px;padding:24px}
 </style>
 <main id="reader" hidden>
-<nav id="bar" aria-label="Reading controls"><a href="#contents">Contents</a><a id="gl" href="#guide">Guide</a><button id="small" aria-label="Smaller text">A−</button><button id="big" aria-label="Larger text">A+</button><button id="mode">Night</button><i id="prog"></i></nav>
+<nav id="bar" aria-label="Reading controls"><a href="#contents">Contents</a><a id="gl" href="#guide">Guide</a><button id="small" aria-label="Smaller text">A−</button><button id="big" aria-label="Larger text">A+</button><button id="mu" class="mus" aria-pressed="false" aria-label="Music">♪</button><button id="mode">Night</button><i id="prog"></i></nav>
 <article id="prologue" data-label="Prologue">
-<header><h2>Prologue</h2></header>
+<header><h2>Prologue</h2><button class="mus" aria-pressed="false">♪ Play music</button></header>
 <p class="t">“Have you ever wondered what the world would be like centuries from now?” a lingering voice whispers. The wind carries the echoes of a distant past, a time when humanity was a masterpiece of beauty and perfection. The world was a marvel of technology, filled with wonder and enchantment. But that was before the corrupting influence of the seven deadly sins – pride, envy, gluttony, and others – ravaged humanity, transforming the world into a dystopian nightmare.</p>
 <p class="t">Centuries later, the sins have receded, but their legacy remains, leaving humanity in shambles. In a desperate bid to reclaim their place, humans have developed extraordinary abilities. Some can control the elements, wielding power over water and fire, while others possess the gift of communicating with animals.</p>
 <p class="t">Humanity has fragmented into seven distinct groups, each bearing a unique trait. Years later, an enigmatic angel appears, bearing a message that will change the course of history. To save humanity, seventy children from across the seven groups will participate in the Trials of Paradise. The victor will be granted the power to either redeem humanity or reshape it in their own image.</p>
 <p class="t">Will these children be able to overcome the challenges ahead, or is humanity indeed destined to die? The fate of the world hangs in the balance, as the trials begin and the true nature of humanity is put to the test.</p>
 </article>
 <article id="chapter-1" data-label="Chapter One">
-<header><p>Chapter One</p><h2>How it All Started and Where it’s Going</h2></header>
+<header><p>Chapter One</p><h2>How it All Started and Where it’s Going</h2><button class="mus" aria-pressed="false">♪ Play music</button></header>
 <p class="t">A long, long time ago, about two decades past, the world witnessed a day like no other. It was a day filled with lifelessness, sorrow, and distress. The sky was cloudy and gloomy, as if foretelling the storm to come. And then it did – the rain poured down, accompanied by flashes of lightning that struck houses and felled trees. Just as suddenly as it began, the rain stopped, and a crack formed in the sky. A mysterious figure descended, revealed to be an archangel. The Gods had finally remembered humanity.</p>
 <p class="t">The archangel’s message to the world was one of hope. He announced that the Gods, having taken pity on humanity, had decided to offer a chance at salvation. The archangel declared that in two decades, he would return to collect seventy children – in this world, a child is anyone below or exactly twenty years old; once you turn twenty-one, you’re considered an adult.</p>
 <p class="t">Two decades have since passed, and humanity has fragmented into seven distinct sects, each containing clans and disciples trained to overcome the Trials of Paradise. The motto “<em>Only the strong shall survive</em>“ echoes through their preparations.</p>
@@ -157,7 +159,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 <p class="t">So tell me... are you ready?</p>
 </article>
 <article id="chapter-2" data-label="Chapter Two">
-<header><p>Chapter Two</p><h2>The Archangel Descends Part One</h2></header>
+<header><p>Chapter Two</p><h2>The Archangel Descends Part One</h2><button class="mus" aria-pressed="false">♪ Play music</button></header>
 <p class="t">“The time has finally arrived,” declared an old man in his fifties, clad in a red robe adorned with the symbol of the Fire Sect. “Tomorrow, the archangel shall arrive, and from our sect, we shall triumph and claim the strongest sect who saved humanity,” said the patriarch.</p>
 <p class="t">“Are you ready, sir?” asked a young man in his thirties, named Uthman.</p>
 <p class="t">“Oh, Uthman, you’re here. Let’s start going,” replied the patriarch.</p>
@@ -178,7 +180,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 <p class="t">As the meeting ended and the patriarchs began discussing among themselves, the Hidden Mist Sect patriarch vanished. With only a few hours left until midnight, the archangel’s descent was imminent.</p>
 </article>
 <article id="chapter-3" data-label="Chapter Three">
-<header><p>Chapter Three</p><h2>The Archangel Descends Part Two</h2></header>
+<header><p>Chapter Three</p><h2>The Archangel Descends Part Two</h2><button class="mus" aria-pressed="false">♪ Play music</button></header>
 <p class="t">After the meeting, the Patriarch of the Mountain Climber sect left to prepare for the arrival of the Archangel. “My Lord, we are to send five of our best disciples who we think are qualified to enter and succeed in the trials of Paradise. Who do you think we should send?” said one of the sons of the sect.</p>
 <p class="t">“Of course we are going to send you and your peers, Segun. Go now and inform them,” said the Patriarch.</p>
 <p class="t">But Segun protested, “Father, I am the strongest in the sect. Apart from you and Mother, the second strongest is Juwon. Why not allow my little brother to also participate?”</p>
@@ -199,7 +201,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 <p class="t">In the fire sect, forest sect and wind bearer sect. They were all discussing the amount of disciples to send. The wind bearer sect agreed to send 15 disciples, fire sect 13 disciples and then Ocean sect 12. In two hours time the Archangel is expected to descend, are you a little excited?</p>
 </article>
 <article id="chapter-4" data-label="Chapter Four">
-<header><p>Chapter Four</p><h2>The Archangel Descent Part Three</h2></header>
+<header><p>Chapter Four</p><h2>The Archangel Descent Part Three</h2><button class="mus" aria-pressed="false">♪ Play music</button></header>
 <p class="t">Deep in the forest, there is a beautiful and majestic place. This place contains the Forest Sect. A young Forest Sect disciple who seems to be hunting, his ears look kind of elvish, his dazzling appearance it was simply a sight to behold. As he finally caught his prey, “Wow, Greg, you did it, you did a great job, you finally halted down that large beast,” said a young girl who looks like she is of the age of fifteen and she is wearing a robe from the Forest Sect.</p>
 <p class="t">“It took less time now because there was no need for me to wear the sect robe,” said the young man. “I agree that the robe does restrain the movement a little, but come on, that was faster than last time,” said the young girl, Alicia.</p>
 <p class="t">They both headed back to the sect. As they walked, the forest surroundings seemed to come alive, with leaves rustling and birds chirping in harmony. The young man, Greg, couldn’t help but feel a sense of pride and accomplishment after successfully halting down the large beast. Alicia walked beside him, her eyes shining with admiration.</p>
@@ -238,7 +240,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 <p class="t">As the Archangel’s descent approaches, the stage is set for a dramatic and potentially life-changing event. Will Gabriel, Greg, Alicia, and their friends be able to overcome their challenges and emerge stronger, or will the trials of paradise prove too great to overcome?</p>
 </article>
 <article id="chapter-5" data-label="Chapter Five">
-<header><p>Chapter Five</p><h2>The Archangel Finally Descends</h2></header>
+<header><p>Chapter Five</p><h2>The Archangel Finally Descends</h2><button class="mus" aria-pressed="false">♪ Play music</button></header>
 <p class="t">It’s been two decades since the Archangel last descended upon the world. The night of its return had finally arrived. At exactly 12 AM, midnight, a familiar scene unfolded, reminiscent of the one I’d witnessed twenty years ago. The sky raged with heavy rain, lightning flashed, and thunder boomed. Then, as suddenly as it began, the rain ceased. A glowing crack formed in the sky, and the Archangel descended.</p>
 <p class="t">Radiating glory and grace, the Archangel spoke in an otherworldly voice, “Humans, you seem to have grown stronger since my last visit to your realm. I’ve come to collect the promised children. The portal before you leads to paradise, but only those under twenty years of age may enter. Anyone who disobeys will face death.” The Archangel’s smile grew wild as it uttered these words.</p>
 <p class="t">After the seventy children had entered the portal, it closed, reappearing in each of the seven sects, allowing the children from each sect to enter. The Archangel stood visible to all, his presence bridging the distance between the sects. His voice echoed globally, “I guess that’s all for now. You better wish them good luck, because they really do need it.” With a gracious flourish, the Archangel flew back into the crack in the sky. As he vanished, lightning struck, blindingly bright, and the Archangel disappeared along with the portal.</p>
@@ -273,7 +275,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 <p class="t">The true essence of the first trial revealed itself: only the strong would survive, and the question lingered – is humanity worth saving? The disciples were left to ponder this as they struggled to come to terms with the trauma they had endured. The trial had tested their resolve, strength, and wits, and only time would tell who would emerge victorious.</p>
 </article>
 <article id="chapter-6" data-label="Chapter Six">
-<header><p>Chapter Six</p><h2>Pain</h2></header>
+<header><p>Chapter Six</p><h2>Pain</h2><button class="mus" aria-pressed="false">♪ Play music</button></header>
 <img class="art" src="mira.jpg" width="1200" height="800" draggable="false" alt="Three friends seen from behind, holding hands in the sea at sunset">
 <p class="t">The ocean sprawled before me, waves crashing against the shore like a relentless drumbeat. I stood there, column-like, unmoving, as the water’s rhythmic motion seemed to echo the turmoil within. Yet, I’d come to realize that pain, this overwhelming force that shapes our world, might not be as concrete as it feels.</p>
 <p class="t">Pain, some say, is just a metaphor. A construct of our minds, a figment of imagination. If that’s true, then the world revolves around our collective imagination. Every decision, every action, every reaction stems from the desire to avoid or escape pain.</p>
@@ -307,7 +309,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 <p class="t">I always wondered if I could see the end of this story, but it was not meant to be. I trained Natasha and paved the way for her to enroll in the sect. I begged my parents to allow her to enroll, and then they allowed it. Natasha was always too pessimistic, and Kamilia was always hot-tempered but still a lot more optimistic than me and Natasha.</p>
 <p class="t">Natasha finally managed to become an inner disciple after two years of being an outer disciple. I knew that she was hiding something from me, perhaps an ability, but I wasn’t really bothered. The only thing I was afraid of was whether I would make an impact in their life and in this story, whether in a positive or negative way.</p>
 <p class="t">Today finally came, the Archangel descended, and I felt myself growing more anxious because I sensed that the end was near for me. The first trial began, and I was holding up with my friends. No, I was hiding and trying my best not to die. Then finally, I snapped. I couldn’t do it anymore. I couldn’t go on with them. I cried, shouted, and begged inside and also prayed for the trials to end.</p>
-<p class="t">Then it happened... I died. Yes, I died. I was stabbed by the person I loved the most, but I knew it couldn’t have been her after all, she was right in front of me when I was stabbed in the back. But I didn’t want to leave... I still wanted to be with them. She sobs. I knew it wasn’t anyone’s fault because they were all frozen with fear, even Natasha and Kamilia, they couldn’t do anything. Even though I couldn’t do anything, my head was detached from my body.</p>
+<p class="t" id="cue">Then it happened... I died. Yes, I died. I was stabbed by the person I loved the most, but I knew it couldn’t have been her after all, she was right in front of me when I was stabbed in the back. But I didn’t want to leave... I still wanted to be with them. She sobs. I knew it wasn’t anyone’s fault because they were all frozen with fear, even Natasha and Kamilia, they couldn’t do anything. Even though I couldn’t do anything, my head was detached from my body.</p>
 <p class="t">As I looked down from above with the little consciousness I had left, I saw my dear friends, the main characters of this story, Natasha and Kamilia, mourning and in shock of my death. I wish I could tell them how grateful I am for the time we had together, for the laughter, adventures, memories we shared. I want them to know I lived a happy life filled with joy, love, and purpose. My purpose was to connect and guide them.</p>
 <aside class="note">
 <h3>Author’s note</h3>
@@ -316,7 +318,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 </aside>
 </article>
 <article id="chapter-7" data-label="Chapter Seven">
-<header><p>Chapter Seven</p><h2>The First Trial Ends</h2></header>
+<header><p>Chapter Seven</p><h2>The First Trial Ends</h2><button class="mus" aria-pressed="false">♪ Play music</button></header>
 <p class="t">“Why? Why? Why did she have to die? Anyone else could have died. Why?”  Kamilia cried out, her voice trembling as tears streamed down her cheeks. It was a heartbreaking sight, one that pierced the hearts of everyone who heard her.</p>
 <p class="t">A new monster had emerged — strange, terrifying, and unlike anything they had faced before. This monster had the power to appear as the person each viewer loved the most. Deep down, they knew it wasn’t truly them… but who could resist such a sight? Who could tell the difference in that moment?</p>
 <p class="t">As Mira’s lifeless body fell, Natasha let out a cry. <em>Her hair suddenly began to glow with a mysterious, radiant light</em>. Then, without warning, she collapsed. Everyone stood frozen in shock. Kamilia rushed to her side, shaking her gently, trying to wake her — but Natasha did not respond. She was alive… but unconscious.</p>
@@ -337,7 +339,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 <p class="t">Now, all they could do was wait… and prepare for what came next.</p>
 </article>
 <article id="chapter-8" data-label="Chapter Eight">
-<header><p>Chapter Eight</p><h2>Rankings and Reflections</h2></header>
+<header><p>Chapter Eight</p><h2>Rankings and Reflections</h2><button class="mus" aria-pressed="false">♪ Play music</button></header>
 <p class="t">The circles still lingered, haunting reminders of their comrades’ lifeless bodies. The angel’s message echoed in their minds as they were transported to a grand, mysterious mansion in Paradise.</p>
 <p class="t">Alicia, Juwon, and Ernesto topped the rankings for the first trial, with Alicia leading the pack. Juwon felt a pang of annoyance, believing he should’ve been first. However, he shrugged it off, acknowledging Alicia’s bravery and contribution to their survival.</p>
 <p class="t">The disciples were given private rooms and access to a training ground. The top three received special pills to enhance their strength during the three-day break. Natasha remained unconscious, and Kamilia trained tirelessly to prepare for the next trial.</p>
@@ -480,6 +482,37 @@ $('tell').onsubmit=e=>{e.preventDefault();const t=note.value.trim();
  const a=document.createElement('a');a.href='https://wa.me/'+['234','909','652','6436'].join('')+'?text='+encodeURIComponent(`${cur.id==='prologue'?'Prologue':label(cur)+' ('+name(cur)+')'}: ${t}`);
  a.target='_blank';a.rel='noopener';document.body.append(a);a.click();a.remove();put('note','');sent=true;
  $('tellmsg').textContent='Now press send in WhatsApp.'};
+
+// Music: silent until a reader asks for it. Chapter 6 stays calm until the reader reaches #cue,
+// then the piano races once and gives way to the quiet part.
+const LOOP={descent:142.2222,calm:91.4286,after:62.2222};
+let ac=null,on=false,part=null,now=null,turned=false,later=0,ask=0;const bufs={};
+const load=k=>bufs[k]??=fetch('music-'+k+'.mp3').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>new Promise((y,n)=>ac.decodeAudioData(b,y,n))).catch(e=>{delete bufs[k];throw e});
+const say=t=>document.querySelectorAll('.mus').forEach(b=>{b.setAttribute('aria-pressed',on);if(b.id!=='mu')b.textContent=t||(on?'♪ Stop music':'♪ Play music')});
+const fade=(n,to,s)=>{const g=n.g.gain,t=ac.currentTime;g.cancelScheduledValues(t);g.setValueAtTime(g.value,t);g.linearRampToValueAtTime(to,t+s)};
+const hush=s=>{clearTimeout(later);if(now){fade(now,0,s);now.s.stop(ac.currentTime+s+.1);now=null}part=null};
+const cueY=()=>$('cue').getBoundingClientRect().top;
+const want=()=>{if(!cur||cur.id==='guide')return part==='grief'?'after':part||'descent';
+ if(cur.id==='chapter-6'){if(!turned&&cueY()<innerHeight*.62){turned=true;return cueY()>-200?'grief':'after'}return !turned?'calm':part==='grief'?'grief':'after'}
+ return cur.id==='chapter-7'||cur.id==='chapter-8'?'after':'descent'};
+const play=async(k,out=1.6,into=2)=>{if(k===part)return;const mine=++ask;clearTimeout(later);part=k;let b;
+ if(!now)say('Loading music…');
+ try{b=await load(k)}catch{if(mine===ask){on=false;hush(.3);say('Music needs internet the first time')}return}
+ if(mine!==ask||!on)return;
+ if(now){fade(now,0,out);now.s.stop(ac.currentTime+out+.1)}
+ const s=ac.createBufferSource(),g=ac.createGain();s.buffer=b;g.gain.value=0;s.connect(g).connect(ac.destination);
+ if(LOOP[k]){s.loop=true;s.loopStart=.5;s.loopEnd=.5+LOOP[k]}
+ s.start();now={s,g};fade(now,.8,k==='grief'?.4:into);say();
+ if(k==='grief')later=setTimeout(()=>play('after',4,4),(b.duration-6)*1000);
+ if(k==='calm')for(const x of['grief','after'])load(x).catch(()=>{})};
+const follow=()=>{if(on&&ac.state==='running')play(want())};
+const stopMusic=()=>{on=false;ask++;if(ac)hush(.6);say()};
+document.querySelectorAll('.mus').forEach(b=>b.onclick=()=>{
+ if(on)return stopMusic();
+ ac??=new(window.AudioContext||window.webkitAudioContext)();on=true;ac.resume();play(want())});
+addEventListener('scroll',()=>{if(on&&cur?.id==='chapter-6'&&!turned)follow()},{passive:true});
+addEventListener('hashchange',()=>{turned=false;if(on)cur?setTimeout(()=>on&&play(want()),400):stopMusic()});
+document.addEventListener('visibilitychange',()=>{if(ac&&on){if(document.hidden){ac.suspend();clearTimeout(later)}else ac.resume().then(()=>{if(part==='grief')play('after',4,4)})}});
 
 setSize();setMode();show();
 document.fonts?.ready.then(()=>{if(cur&&place[cur.id])goTo(place[cur.id])});
