@@ -46,6 +46,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .toc.water{position:relative;background:#0b5273;color:#effaff;padding-top:84px;margin-top:-1px}
 .water .waves{position:absolute;inset:0 0 auto;display:block;width:100%;max-width:none;height:56px}
 .water li a{border-color:#3f8fb0}.water li span,.water li em{color:#bfe6f3}
+.art{display:block;width:100%;height:auto;border-radius:3px}.toc .art{margin-bottom:30px}article .art{margin:0 0 36px}
 .foot{background:#1a0407;color:#f0bcae;padding:28px 20px 36px;text-align:center;font-size:15px}.foot p{margin:4px 0}
 </style>
 <main id="home">
@@ -86,6 +87,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 </section>
 <section class="toc water">
 <svg class="waves" viewBox="0 0 1200 56" preserveAspectRatio="none" aria-hidden="true"><path fill="#8e1522" d="M0 0H1200V20C1100 44 1000 44 900 20S700-4 600 20S400 44 300 20S100-4 0 20z"/><path fill="none" stroke="#7fd0e8" stroke-width="3" vector-effect="non-scaling-stroke" d="M0 34C100 10 200 10 300 34S500 58 600 34S800 10 900 34S1100 58 1200 34"/></svg>
+<img class="art" src="mira.jpg" width="1200" height="800" draggable="false" alt="Three friends seen from behind, holding hands in the sea at sunset">
 <h2>The Mira arc</h2>
 <ol><li><a href="#chapter-6"><b>Pain</b><span>Chapter Six</span><em>10 min</em></a></li>
 <li><a href="#chapter-7"><b>The First Trial Ends</b><span>Chapter Seven</span><em>2 min</em></a></li>
@@ -109,6 +111,9 @@ article h3{font:700 1.5em/1.15 var(--title);margin:1.9em 0 .7em}
 .note{margin-top:3em;padding-top:1.6em;border-top:1px solid var(--rule);font-size:.9em;color:var(--soft)}.note h3{margin-top:0;color:var(--ink)}
 article ol{padding-left:1.4em;margin:0 0 1.15em}article li{margin-bottom:.8em;padding-left:.2em}
 article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.06;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='240'%3E%3Ctext x='30' y='150' transform='rotate(-24 150 120)' font-family='Georgia' font-size='28' fill='%23b03040'%3ELateef H.A%3C/text%3E%3C/svg%3E")}
+#tell{max-width:680px;margin:auto;padding:12px 22px 28px}#tell label{display:block;font:700 30px/1.1 var(--title);margin-bottom:14px}
+#note{display:block;width:100%;padding:12px 14px;border:1px solid var(--soft);border-radius:3px;background:var(--page);color:var(--ink);font:17px/1.5 Literata,Georgia,serif;resize:vertical;-webkit-user-select:text;user-select:text}#note::placeholder{color:var(--soft);opacity:1}
+#send{margin-top:12px;min-height:48px;padding:8px 22px;border:0;border-radius:3px;background:var(--band);color:#fff;font-weight:600}#tellmsg{margin:10px 0 0;font-size:15px;color:var(--soft)}
 #soon{background:var(--band);color:#fff;text-align:center;padding:44px 22px 48px;margin:36px 0 32px}#soon h2{font-size:clamp(32px,6vw,46px)}#soon p{max-width:440px;margin:14px auto 0;color:var(--pale);text-wrap:balance}
 #turn{max-width:680px;margin:auto;padding:12px 22px 72px;display:flex;flex-wrap:wrap;gap:12px}
 #turn a{flex:1 1 200px;padding:14px 18px;border:1px solid var(--rule);border-radius:3px;text-decoration:none;line-height:1.35}
@@ -260,6 +265,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 </article>
 <article id="chapter-6" data-label="Chapter Six">
 <header><p>Chapter Six</p><h2>Pain</h2></header>
+<img class="art" src="mira.jpg" width="1200" height="800" draggable="false" alt="Three friends seen from behind, holding hands in the sea at sunset">
 <p class="t">The ocean sprawled before me, waves crashing against the shore like a relentless drumbeat. I stood there, column-like, unmoving, as the water’s rhythmic motion seemed to echo the turmoil within. Yet, I’d come to realize that pain, this overwhelming force that shapes our world, might not be as concrete as it feels.</p>
 <p class="t">Pain, some say, is just a metaphor. A construct of our minds, a figment of imagination. If that’s true, then the world revolves around our collective imagination. Every decision, every action, every reaction stems from the desire to avoid or escape pain.</p>
 <p class="t">This idea is both liberating and terrifying. It means that our reality is shaped by our perceptions, and that pain’s grip on us is, in a sense, self-imposed. Whenever pain feels most real, I’ll remind myself: it’s just my imagination.</p>
@@ -352,6 +358,7 @@ article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:
 </aside>
 </article>
 
+<form id="tell"><label for="note">Tell Lateef what you think</label><textarea id="note" rows="4" maxlength="1500" placeholder="Your thoughts on this chapter"></textarea><button id="send">Send on WhatsApp</button><p id="tellmsg" role="status">WhatsApp opens with your message ready to send. Lateef will see your number.</p></form>
 <section id="soon" hidden><h2>The second trial is coming</h2><p>You’ve reached the latest chapter. New ones will appear here, on this same link.</p></section>
 <nav id="turn" aria-label="Chapters"><a id="prev"></a><a id="next"></a></nav>
 </main>
@@ -364,6 +371,7 @@ const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('hdd-'+k))??d}catch
 const put=(k,v)=>{try{localStorage.setItem('hdd-'+k,JSON.stringify(v))}catch{}};
 const label=a=>a.dataset.label,name=a=>a.querySelector('h2').textContent;
 history.scrollRestoration='manual';
+const note=$('note');let sent=false;
 let cur=null,size=get('size',19),mode=get('mode',null),place=get('place',{}),moving=false;
 
 // Text size and day/night
@@ -400,13 +408,22 @@ addEventListener('hashchange',show);
 $('next').onclick=()=>{const id=$('next').hash.slice(1);place[id]=0};
 
 // Copy deterrents. These slow casual copying; a browser cannot block screenshots.
-for(const e of['copy','cut','contextmenu','dragstart','selectstart'])addEventListener(e,x=>x.preventDefault());
+for(const e of['copy','cut','contextmenu','dragstart','selectstart'])addEventListener(e,x=>{if(x.target.id!=='note')x.preventDefault()});
 const hide=()=>{if(cur)$('veil').hidden=false},reveal=()=>{$('veil').hidden=true};
-addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&/^[cpsux]$/i.test(e.key))e.preventDefault();if(e.key==='PrintScreen')hide()});
+addEventListener('keydown',e=>{if(e.target.id!=='note'&&(e.ctrlKey||e.metaKey)&&/^[cpsux]$/i.test(e.key))e.preventDefault();if(e.key==='PrintScreen')hide()});
 addEventListener('keyup',e=>{if(e.key==='PrintScreen')hide()});
 addEventListener('blur',hide);addEventListener('focus',reveal);
 document.addEventListener('visibilitychange',()=>document.hidden?hide():reveal());
 $('veil').onclick=reveal;
+
+// Reader messages: written here, sent from the reader's own WhatsApp
+const tip=$('tellmsg').textContent;note.value=get('note','');note.oninput=()=>{sent=false;put('note',note.value)};
+addEventListener('hashchange',()=>{if(sent)note.value='';sent=false;$('tellmsg').textContent=tip});
+$('tell').onsubmit=e=>{e.preventDefault();const t=note.value.trim();
+ if(!t){$('tellmsg').textContent='Write your message first.';note.focus();return}
+ const a=document.createElement('a');a.href='https://wa.me/'+['234','909','652','6436'].join('')+'?text='+encodeURIComponent(`${cur.id==='prologue'?'Prologue':label(cur)+' ('+name(cur)+')'}: ${t}`);
+ a.target='_blank';a.rel='noopener';document.body.append(a);a.click();a.remove();put('note','');sent=true;
+ $('tellmsg').textContent='Now press send in WhatsApp.'};
 
 setSize();setMode();show();
 document.fonts?.ready.then(()=>{if(cur&&place[cur.id])goTo(place[cur.id])});
