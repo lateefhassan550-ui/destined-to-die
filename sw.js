@@ -1,5 +1,5 @@
 // Keeps the novel on the reader's device so it opens without internet.
-const NAME='novel-f85cdd64',NEED=['./','index.html'],EXTRA=['mira.jpg','manifest.webmanifest','icon-192.png','icon-512.png'];
+const NAME='novel-e0e4b05a',NEED=['./','index.html'],EXTRA=['mira.jpg','manifest.webmanifest','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(NAME).then(c=>c.addAll(NEED.map(f=>new Request(f,{cache:'reload'}))).then(()=>Promise.allSettled(EXTRA.map(f=>c.add(f))))))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('novel-')&&n!==NAME).map(n=>caches.delete(n)))).then(()=>clients.claim())));
 self.addEventListener('message',e=>e.waitUntil(caches.open(NAME).then(c=>Promise.all(e.data.map(async u=>{try{const r=await fetch(u,{mode:'cors'});if(r.ok)await c.put(u,r)}catch{}})))));
